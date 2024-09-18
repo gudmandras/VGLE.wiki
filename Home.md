@@ -4,5 +4,5 @@ The plugin main purpose to create more homogeneous spatial distribution from a f
 ## Neighbours
 This function try to swap the neighbours of the holder central polygon(s) with his other parcels. 
 ## Closer
-This function try to swap the parcels of the holder to get closer to the central polygon of the holder. 
-More information about the functions and the parameters of the function is under 
+This function try to swap the parcels of the holder to get closer to the central polygon of the holder.  
+More information about the functions and the parameters of the function is under [Documentation page](https://github.com/gudmandras/VGLE/wiki/Documentation)
