@@ -1,1 +1,26 @@
-Welcome to the VGLE wiki!
+# Plugin description
+Plugin for spatial grouping polygons which have the same value in certain field. The spatial grouping balanced by balanced by field parameter and threshold. Besides, the range of the grouping can be decrease with the distance threshold.
+## Input parameters
+### Input layer
+Vector layer with polygon geometries
+### Give preference for the selected features
+The selected features in the input layer will be used as origo polygons, and the grouping will be around these features. Without these, the origo polygons are the largest polygons per the assigned by field unique values.
+### Only use the selected features
+Only works, if the "Give preference for the selected features" parameter is True. If checked, only the selected polygons will used, else the selected and the largest polygons together.
+### Use single holding's holders polygons
+Use holder's polygons, which have only one polygons.
+### Assigned by field
+The field which contains holder of different number of features inside the input layer.
+### Balanced by field
+The value which applied for the assigned by field's unique values polygons. Recommended an area field.
+### Distance threshold
+The distance range within the grouping for a certain polygon happens. Distance in meter.
+### Tolerance
+The percent for the balance field.
+### Swap to get
+The method, with the grouping will be happen.  
+Neighbours: Change he origo polygons neighbours.
+Closer: Change to get closer the other polygons to the origo polygon.
+### Output directory
+The directory where the outputs will saved.
+
