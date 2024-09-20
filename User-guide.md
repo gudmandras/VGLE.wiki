@@ -1,5 +1,14 @@
 # Plugin description
 Plugin for spatial grouping polygons which have the same value in certain field. The spatial grouping balanced by balanced by field parameter and threshold. Besides, the range of the grouping can be decrease with the distance threshold.
+
+## Implemented algorithms
+### Neighbours
+This function try to swap the neighbours of the holder central polygon(s) with his other parcels. 
+### Closer
+This function try to swap the parcels of the holder to get closer to the central polygon of the holder.
+### Neighbours, than closer
+### Closer, than neighbours  
+
 ## Input parameters
 ### Input layer
 Vector layer with polygon geometries
