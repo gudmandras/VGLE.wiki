@@ -1,4 +1,4 @@
-Land governance (LaGo) in Ethiopia Boosting agricultural productivity and securing land tenure rights through land consolidation efforts
+**Land governance (LaGo) in Ethiopia Boosting agricultural productivity and securing land tenure rights through land consolidation efforts**
 ***
 
 # Introduction
