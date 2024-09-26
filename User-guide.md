@@ -51,6 +51,8 @@ This function try to swap the neighbours of the holder central polygon(s) with h
 ### Closer
 This function try to swap the parcels of the holder to get closer to the central polygon of the holder.
 ### Neighbours, than closer
+Combinated run, first Neighbours, than Closer function will be run on the results of the Neighbours.   
 ### Closer, than neighbours  
+Combinated run, first Closer, than Neighbours function will be run on the results of the Closer.
 
 
