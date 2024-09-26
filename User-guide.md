@@ -3,8 +3,8 @@ QGIS plugin main purpose to create more homogeneous spatial distribution from a 
 
 ## Installation
 To install the latest development version of the plugin, follow these steps:   
-Download the ZIP archive from the [main](https://github.com/gudmandras/VGLE/tree/main) branch
-Unzip and copy the folder ORStools into your system's QGIS plugin directory:
+Download the ZIP archive from the [main](https://github.com/gudmandras/VGLE/tree/main) branch   
+Unzip and copy the folder ORStools into your system's QGIS plugin directory:   
 
 Linux: ~/.local/share/QGIS/QGIS3/profiles/default/python/plugins
 Windows: C:\Users\USER\AppData\Roaming\QGIS\QGIS3\profiles\default\python\plugins
