@@ -1,13 +1,9 @@
 # Plugin description
-Plugin for spatial grouping polygons which have the same value in certain field. The spatial grouping balanced by balanced by field parameter and threshold. Besides, the range of the grouping can be decrease with the distance threshold.
+QGIS plugin main purpose to create more homogeneous spatial distribution from a fragmented parcel system, through redistribution. Plugin for spatial grouping polygons which have the same value in certain field. The spatial grouping balanced by "balanced by field" and "threshold" parameter. Besides, the range of the grouping can be decrease with the "distance threshold" parameter.
 
-## Implemented algorithms
-### Neighbours
-This function try to swap the neighbours of the holder central polygon(s) with his other parcels. 
-### Closer
-This function try to swap the parcels of the holder to get closer to the central polygon of the holder.
-### Neighbours, than closer
-### Closer, than neighbours  
+## Installation
+
+## GUI 
 
 ## Input parameters
 ### Input layer
@@ -32,4 +28,14 @@ Neighbours: Change he origo polygons neighbours.
 Closer: Change to get closer the other polygons to the origo polygon.
 ### Output directory
 The directory where the outputs will saved.
+
+
+## Implemented algorithms ("Swap to get" parameters options)
+### Neighbours
+This function try to swap the neighbours of the holder central polygon(s) with his other parcels. 
+### Closer
+This function try to swap the parcels of the holder to get closer to the central polygon of the holder.
+### Neighbours, than closer
+### Closer, than neighbours  
+
 
