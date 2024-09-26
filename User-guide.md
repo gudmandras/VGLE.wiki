@@ -10,7 +10,7 @@ To install the latest development version of the plugin, follow these steps:
     Mac OS: Library/Application Support/QGIS/QGIS3/profiles/default/python/plugins
 3. Restart QGIS and if necessary, activate the ORS Tools plugin over the Plugin Manager.
 
-The plugin will be available over the official [QGIS plugin repository](https://plugins.qgis.org/plugins/ORStools/) and is best installed from the QGIS built-in Plugin Manager.
+The plugin will be available over the official [QGIS plugin repository](https://plugins.qgis.org/plugins/fresh/) and is best installed from the QGIS built-in Plugin Manager.
 
 ## GUI 
 
