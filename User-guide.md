@@ -43,16 +43,12 @@ The directory where the outputs will saved. Two output layer will be created, wi
 First: Vector layer, with the base layer name + algorithm name + timestamp   
 Second: Merged layer, a dissolved vector layer based on the final state of the grouping. (Because of the dissolving, only the last field is valid in this layer)   
 
-## Implemented algorithms ("Swap to get" parameters options)
+## Implemented main algorithms ("Swap to get" parameters options)
 ### Neighbours
 This function try to swap the neighbours of the holder central polygon(s) with his other parcels. 
 ![image](https://github.com/user-attachments/assets/6b15666f-aa50-4aef-82f4-7ba844b5d6a3)
 
 ### Closer
 This function try to swap the parcels of the holder to get closer to the central polygon of the holder.
-### Neighbours, than closer
-Combinated run, first Neighbours, than Closer function will be run on the results of the Neighbours.   
-### Closer, than neighbours  
-Combinated run, first Closer, than Neighbours function will be run on the results of the Closer.
 
 
