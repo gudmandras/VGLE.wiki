@@ -2,7 +2,7 @@
 QGIS plugin main purpose to create more homogeneous spatial distribution from a fragmented parcel system, through redistribution. Plugin for spatial grouping polygons which have the same value in certain field. The spatial grouping balanced by "balanced by field" and "threshold" parameter. Besides, the range of the grouping can be decrease with the "distance threshold" parameter.
 
 ## Installation
-To install the latest development version of the plugin, follow these steps:
+To install the latest development version of the plugin, follow these steps:   
 Download the ZIP archive from the [main](https://github.com/gudmandras/VGLE/tree/main) branch
 Unzip and copy the folder ORStools into your system's QGIS plugin directory:
 
