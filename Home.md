@@ -11,8 +11,8 @@ Information for developers are under [For Developers page](https://github.com/gu
 # Acknowledgments
 Roles:   
 András Gudmann - developer,   
-Samson, Mariam Haile - tester,
-Adam Podolcsak - original idea,
+Samson, Mariam Haile - tester,   
+Adam Podolcsak - original idea,   
 Weldeyes, Temechew Mekasha - land consolidation expert 
 
 
