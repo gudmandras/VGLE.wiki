@@ -50,5 +50,6 @@ This function try to swap the neighbours of the holder central polygon(s) with h
 
 ### Closer
 This function try to swap the parcels of the holder to get closer to the central polygon of the holder.
+![closer](https://github.com/user-attachments/assets/af8b978b-2a35-4f74-b6e4-a52def606cbc)
 
 
